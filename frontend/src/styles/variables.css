@@ -1,0 +1,39 @@
+:root {
+  /* Core palette */
+  --bg-base: #0a0a0a;
+  --bg-panel: #111111;
+  --bg-surface: #181818;
+  --bg-input: #1c1c1c;
+  --bg-hover: #222222;
+
+  /* Borders */
+  --border-dim: #282828;
+  --border-mid: #333333;
+  --border-bright: #444444;
+
+  /* Accent — amber/orange */
+  --accent: #f5a623;
+  --accent-dim: #c47d0e;
+  --accent-glow: rgba(245, 166, 35, 0.15);
+  --accent-bright: #ffba42;
+
+  /* Text */
+  --text-primary: #e8e8e0;
+  --text-secondary: #888880;
+  --text-dim: #555550;
+  --text-accent: #f5a623;
+
+  /* Calibration marker colors */
+  --marker-x: #ff4444;
+  --marker-y: #4488ff;
+  --marker-point: #f5a623;
+
+  /* Typography */
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+
+  /* Sizing */
+  --header-height: 72px;
+  --panel-gap: 1px;
+  --radius: 0px;
+}

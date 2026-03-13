@@ -1,0 +1,16 @@
+.canvas-wrapper {
+  width: 100%;
+  background: #000;
+  border: 1px solid var(--border-mid);
+  position: relative;
+  overflow: hidden;
+}
+
+.image-canvas {
+  display: block;
+  max-width: 100%;
+}
+
+.image-canvas.crosshair {
+  cursor: crosshair;
+}
